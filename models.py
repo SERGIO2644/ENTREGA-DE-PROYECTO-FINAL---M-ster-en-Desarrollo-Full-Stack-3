@@ -1,0 +1,1 @@
+{% extends 'core/base.html' %}{% block content %}<div class="card"><h1>{{ titulo }}</h1><form method="post">{% csrf_token %}{{ form.as_p }}<button class="btn" type="submit">Guardar</button></form></div>{% endblock %}
